@@ -30,14 +30,14 @@ importers:
         specifier: ^6.19.6
         version: 6.20.4(@mui/material@5.18.0(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@mui/system@5.18.0(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@powersync/common':
-        specifier: ^1.53.2
-        version: 1.53.2
+        specifier: ^1.54.0
+        version: 1.54.0
       '@powersync/react':
         specifier: ^1.10.0
-        version: 1.10.0(@powersync/common@1.53.2)(react@18.3.1)
+        version: 1.10.0(@powersync/common@1.54.0)(react@18.3.1)
       '@powersync/web':
-        specifier: ^1.38.2
-        version: 1.38.2(@journeyapps/wa-sqlite@1.7.0)(@powersync/common@1.53.2)
+        specifier: ^1.38.3
+        version: 1.38.3(@journeyapps/wa-sqlite@1.7.0)(@powersync/common@1.54.0)
       convex:
         specifier: ^1.40.0
         version: 1.40.0(react@18.3.1)
@@ -100,8 +100,8 @@ importers:
         specifier: ^1.52.0
         version: 1.60.0
       powersync:
-        specifier: ^0.9.6
-        version: 0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
+        specifier: ^0.10.0
+        version: 0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
       prettier:
         specifier: ^3.2.5
         version: 3.8.3
@@ -898,8 +898,8 @@ packages:
     resolution: {integrity: sha512-rNCG4hUm+kPXFbhJfAVk/fZ3OdWJYwBDASlyX8CqOLP0MssjIGl7iEgfZz7TMuZFa+KucupKU5NRSc0KWfPTQA==}
     engines: {node: '>=18.0.0'}
 
-  '@oclif/plugin-plugins@5.4.72':
-    resolution: {integrity: sha512-eZ9BWmKzO8BomPLbAcfYHUSm8gxgxYvyF/yeDIycDfxvY/hHA0ibqdQ6UBNi7lzuVOoWi4VmkY3wnvdXX3Fo1g==}
+  '@oclif/plugin-plugins@5.4.74':
+    resolution: {integrity: sha512-v4UFRyY6Olc551xGduzhsMYPfzKVc5Nezzc3LwSLoQxQ3AYEU+lcOtTbVW9YzpALX9IxfY2BRQzkBdw60QbkEA==}
     engines: {node: '>=18.0.0'}
 
   '@oclif/table@0.5.9':
@@ -933,30 +933,30 @@ packages:
   '@popperjs/core@2.11.8':
     resolution: {integrity: sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==}
 
-  '@powersync/cli-core@0.9.6':
-    resolution: {integrity: sha512-iBqK0tNa4kpqovO2KoeSrYxAQD8WS2a8jOhZFvAq2XdUZrYHv9C4DxS6GKialyoXO2AeMfZVLRalV4HSuJdUCw==}
+  '@powersync/cli-core@0.10.0':
+    resolution: {integrity: sha512-plp3ELNokbkVyWzn8xX9OqRh9MXtJWdVhem5ejW201GI+drnpL46RARRfQAgM0IsMugoA/3heZGPhb1jWVvbMg==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/cli-plugin-config-edit@0.9.6':
-    resolution: {integrity: sha512-g+XKp8kuc95102t8r/zk4kLJUI/WfIVQzqn8/qfXwk9rW2rz5bLhdkSiPA+ynA/XjdnOJTRs8NKDQoIr0jnK0A==}
+  '@powersync/cli-plugin-config-edit@0.10.0':
+    resolution: {integrity: sha512-swhPH+SZQW8VaCKHoWIOqMzmswDb2BDV5vOHa4p8P4lasamhrq/OlnMiGZtt2j2Qx55+Hqfjr/hHR6A0oexBGw==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/cli-plugin-docker@0.9.6':
-    resolution: {integrity: sha512-47PcHTT/T252cIrNZ/mnaSmHsC+MlNuR7a34tHLW47zfMSWRDJS5m7tekqB9mTr4Qz1280mMi1ezwhMzIHwcqA==}
+  '@powersync/cli-plugin-docker@0.10.0':
+    resolution: {integrity: sha512-btxkNhYb9dTF+eNghp7PKvqWjMDUP8/oC6gFMLwhJhH7/rknt9MPo503BqYwz8dkWrW0CTz5Gpxm7i2FMISPMw==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/cli-schemas@0.9.6':
-    resolution: {integrity: sha512-uFAOyvQyy6HyCMtdr/o2B3CSOhiSMDvlayxOBO9SNi5Qs/oPh1k3F7fKHqI8/wabZOeeydy0upoKXJejNtb8cA==}
+  '@powersync/cli-schemas@0.10.0':
+    resolution: {integrity: sha512-/eA5YhHx4Li80vctfpKfHRSPcHNf8D8HZU1YUIIACWVElhBxZUY5zmSKhVPSXLFUQy7jri43ubd3Diss+KaqKA==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/common@1.53.2':
-    resolution: {integrity: sha512-y+GtaLL4imFIWOatErIAEozNZPcIkAcA24c2Mso124ZFStOEeP8LJTSMDxPhyK14mzSnBk2dSjrOAjNz7m2B8g==}
+  '@powersync/common@1.54.0':
+    resolution: {integrity: sha512-/gzitw4iQL4UI7ILf7TUzCy/cfbDJGU3/aiN/ciaLtDd2Uts3wYARVKclSW0OJhPPisKCX0E8Ev/iZGQPbTgDA==}
 
-  '@powersync/management-client@0.1.2':
-    resolution: {integrity: sha512-EwiIC/ZsPKX380J4LDMCPCjhqBEuXWt3XtSupgEqIf77y+O+0/gytrmsLVDRzqIEO997El+wRyzz5JHqPnRuFQ==}
+  '@powersync/management-client@0.1.3':
+    resolution: {integrity: sha512-c4+QKEHQVEUxLhk1ZT7KvnHVL9qMW59ACjFWmcvTQLBwmpwUGn/wmyiR0GzbbYueDlzTqsmt2bv2+He/WWCYkw==}
 
-  '@powersync/management-types@0.2.1':
-    resolution: {integrity: sha512-WbqAz9OyFwHLtrcBWpiieVKcTkp9tieZFa1mielFKmaFgLTEGSLuzWrFveCwCt9ZFnYo+G/vfSQkyXcK8sQtfg==}
+  '@powersync/management-types@0.2.2':
+    resolution: {integrity: sha512-cVBpbqCgRaonpT0WhZehEt8fXmL2ilc7HZ88tubXELEwmyzUZwgpVaQL/oN5iixJoMv38lh9L6zYAolcURGyNQ==}
 
   '@powersync/react@1.10.0':
     resolution: {integrity: sha512-orM29qocbF8zYTBM27j9nPNztyplpbNVaw8djpqxl8N2wESqHTbHOKpatg+Fa5aofgjzmrkiGwevJvCbiWYYWQ==}
@@ -970,11 +970,11 @@ packages:
   '@powersync/service-jsonbig@0.17.13':
     resolution: {integrity: sha512-S90x8xgYYaiNBi6pnBbSxqiZlXUhEDb10HfTs5maLPVYIlDKXG5YlhP1DVv/csFNCuIuMC1F5ABXnN2rNjfajg==}
 
-  '@powersync/service-schema@1.21.0':
-    resolution: {integrity: sha512-m5QfEwOMk8Gu+6qNeWqS9RaNDNL8WQb3kaeMyo98egpasWPeQzD2BE1nhzJLpbsVSV9WchnNDDr1jRikvnRjLg==}
+  '@powersync/service-schema@1.22.0':
+    resolution: {integrity: sha512-RyCzjNKHqnRKavHSQw7AtNGaItNKtpoJPktAsrt3zFcR0SckRk9aqXZvSYMhJvd6zKAb9B/ZybHhNcBJRjTXGg==}
 
-  '@powersync/service-sync-rules@0.36.0':
-    resolution: {integrity: sha512-WlV4pOK1QwsM+6Bvy5Vkq04xmb0E1FcbWgqnQcbVJpKnSGul8osRDoIC/2JSNOauwxTqNXf0Ec8n6tzD9SSWOQ==}
+  '@powersync/service-sync-rules@0.37.0':
+    resolution: {integrity: sha512-9uGwM3EPI4DZfabClth1nDikiqerlKhiG+uS/oie4yUxk6VZGua0UsgfZSGSsulBeiHomzTSQ5MiwIT2KnRzPw==}
 
   '@powersync/service-types@0.15.2':
     resolution: {integrity: sha512-GXQqCuTME+S1nV9CLbxtgYuAtMGFFLkDubm+DRTNGQqur8wBVzJp3haHCHFBVJ03Bhec+K7AIrB6CTii7b/HJg==}
@@ -982,12 +982,12 @@ packages:
   '@powersync/sync-config-tools@0.1.2':
     resolution: {integrity: sha512-/K/FgVRvOLPZgREKHHf4C9WZ7macygzVSuqW2GvLHaFjbRaEtSgENrCqF06+JdPP14UxkrPkLCyqXfpj9yNVAQ==}
 
-  '@powersync/web@1.38.2':
-    resolution: {integrity: sha512-lAHpqTnywK/wy120HSS2O8IRSYYXDAVJV8opGGOcBQZwbCB1h8vHk4vJDyJ012iWq6onUJHnQOD95KHzGRR+pw==}
+  '@powersync/web@1.38.3':
+    resolution: {integrity: sha512-rID0jWVhON68IxqfyomQzAK6kTKG6LH9PCjRovKDD3tuMRNiLrcZCS584JEbh7y6N+UHxIuDUckcUbi3ckeOmA==}
     hasBin: true
     peerDependencies:
       '@journeyapps/wa-sqlite': ^1.5.0
-      '@powersync/common': ^1.53.2
+      '@powersync/common': ^1.54.0
 
   '@remix-run/router@1.23.2':
     resolution: {integrity: sha512-Ic6m2U/rMjTkhERIa/0ZtXJP17QUi2CbWE7cqx4J58M8aA3QTfW+2UlQ4psvTX9IO1RfNVhK3pcpdjej7L+t2w==}
@@ -1304,8 +1304,8 @@ packages:
   '@types/node@15.14.9':
     resolution: {integrity: sha512-qjd88DrCxupx/kJD5yQgZdcYKZKSIGBVDIBE1/LTGcNm3d2Np/jxojkdePDdfnBHJc5W7vSMpbJ1aB7p/Py69A==}
 
-  '@types/node@24.12.4':
-    resolution: {integrity: sha512-GUUEShf+PBCGW2KaXwcIt3Yk+e3pkKwWKb9GSyM9WQVE+ep2jzmHdGsHzu4wgcZy5fN9FBdVzjpBQsYlpfpgLA==}
+  '@types/node@24.13.2':
+    resolution: {integrity: sha512-fRa09kZTgu8o71KFcDjUFuc7F+dEbZYZmkI0mg5YBTRs0yMKjYHsq/c0urDKeDb+D5qVgXOdFcuu+DZPKOITwA==}
 
   '@types/node@25.7.0':
     resolution: {integrity: sha512-z+pdZyxE+RTQE9AcboAZCb4otwcrvgHD+GlBpPgn0emDVt0ohrTMhAwlr2Wd9nZ+nihhYFxO2pThz3C5qSu2Eg==}
@@ -2273,8 +2273,8 @@ packages:
     resolution: {integrity: sha512-ppwTtiJZq0O/ai0z7yfudtBpWIoxM8yE6nHi1X47eFR2EWORqfbu6CnPlNsjeN683eT0qG6H/Pyf9fCcvjnnnQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  npm@11.16.0:
-    resolution: {integrity: sha512-A74XL8OxmcegZDMWPkWb5bEQppg8HdYwW3rBD2sPoS4UQHVajfaxBkqyzLeJ3wR0kZ+5xoTjItxXaF7eIXUsyw==}
+  npm@11.17.0:
+    resolution: {integrity: sha512-PurxiZexEHDTE4SSaLI3ZrnbAGiZfeyUcQcxcP5D+hfytNAze/D1IzDuInTn9XVLIbAQUnQuSPXJx02LHjLvQw==}
     engines: {node: ^20.17.0 || >=22.9.0}
     hasBin: true
     bundledDependencies:
@@ -2474,8 +2474,8 @@ packages:
     resolution: {integrity: sha512-dM0jVuXJPsDN6DvRpea484tCUaMiXWjuCn++HGTqUWzGDjv5tZkEZldAJ/UMlqRYGFrD/etByo4/xOuC/snX2A==}
     engines: {node: '>=20'}
 
-  powersync@0.9.6:
-    resolution: {integrity: sha512-EoXlqOTKnhtenH45p3XL1s/PJKGzqH3ZGcbi1eLEgxfo/s0Yvy45/jRZrr3PoOiBCyer3CPdiSeJhccm2cdM3g==}
+  powersync@0.10.0:
+    resolution: {integrity: sha512-c9ZH6XwsYcXsuQFqDfbla+kzaY5/WO4LtYzJfiK77us5lgt3cyhtysz+dunR0KM0XBMvO0j98VKoIqX5H20Glg==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -2666,8 +2666,8 @@ packages:
   secure-json-parse@4.1.0:
     resolution: {integrity: sha512-l4KnYfEyqYJxDwlNVyRfO2E4NTHfMKAWdUuA8J0yve2Dz/E/PdBepY03RvyJpssIpRFwJoCD55wA+mEDs6ByWA==}
 
-  semver@7.8.1:
-    resolution: {integrity: sha512-rkVq3IXh+4FDGch+KwzX3aV9W3kO54GyEgpvBzSyctDA6Xtd7RJQV1xmXbeQp5v7+VzLOfVqiutSE6GICgPFvg==}
+  semver@7.8.4:
+    resolution: {integrity: sha512-rUCObTnP32Q08R2uuIrt7r9PlEonuTmtuXYcW6s5kjdlj3xbnwe+21yXptAUYcMAABLkYYTtnmzb3w3EDZfueA==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2861,8 +2861,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  undici-types@7.16.0:
-    resolution: {integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==}
+  undici-types@7.18.2:
+    resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
 
   undici-types@7.21.0:
     resolution: {integrity: sha512-w9IMgQrz4O0YN1LtB7K5P63vhlIOvC7opSmouCJ+ZywlPAlO9gIkJ+otk6LvGpAs2wg4econaCz3TvQ9xPoyuQ==}
@@ -3638,7 +3638,7 @@ snapshots:
 
   '@journeyapps-labs/micro-codecs@1.0.3':
     dependencies:
-      '@types/node': 24.12.4
+      '@types/node': 24.13.2
       bson: 6.10.4
       ts-codec: 1.3.0
 
@@ -3800,7 +3800,7 @@ snapshots:
       is-wsl: 2.2.0
       lilconfig: 3.1.3
       minimatch: 10.2.5
-      semver: 7.8.1
+      semver: 7.8.4
       string-width: 4.2.3
       supports-color: 8.1.1
       tinyglobby: 0.2.17
@@ -3832,16 +3832,16 @@ snapshots:
     dependencies:
       '@oclif/core': 4.11.4
 
-  '@oclif/plugin-plugins@5.4.72':
+  '@oclif/plugin-plugins@5.4.74':
     dependencies:
       '@oclif/core': 4.11.4
       ansis: 3.17.0
       debug: 4.4.3(supports-color@8.1.1)
-      npm: 11.16.0
+      npm: 11.17.0
       npm-package-arg: 11.0.3
       npm-run-path: 5.3.0
       object-treeify: 4.0.1
-      semver: 7.8.1
+      semver: 7.8.4
       validate-npm-package-name: 5.0.1
       which: 4.0.0
       yarn: 1.22.22
@@ -3888,14 +3888,14 @@ snapshots:
 
   '@popperjs/core@2.11.8': {}
 
-  '@powersync/cli-core@0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-core@0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
     dependencies:
       '@journeyapps-labs/common-sdk': 1.0.4(@types/json-schema@7.0.15)
       '@journeyapps-labs/micro-errors': 1.0.1
       '@oclif/core': 4.11.4
-      '@powersync/cli-schemas': 0.9.6(babel-plugin-macros@3.1.0)
-      '@powersync/management-client': 0.1.2(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
+      '@powersync/cli-schemas': 0.10.0(babel-plugin-macros@3.1.0)
+      '@powersync/management-client': 0.1.3(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/management-types': 0.2.2(babel-plugin-macros@3.1.0)
       '@powersync/service-client': 0.0.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
       keychain: 1.5.0
       yaml: 2.9.0
@@ -3903,10 +3903,10 @@ snapshots:
       - '@types/json-schema'
       - babel-plugin-macros
 
-  '@powersync/cli-plugin-config-edit@0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-plugin-config-edit@0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
     dependencies:
       '@oclif/core': 4.11.4
-      '@powersync/cli-core': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-core': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
       open: 11.0.0
       wait-port: 1.1.0
     transitivePeerDependencies:
@@ -3914,13 +3914,13 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  '@powersync/cli-plugin-docker@0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-plugin-docker@0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)':
     dependencies:
       '@inquirer/prompts': 7.10.1(@types/node@25.7.0)
       '@oclif/core': 4.11.4
-      '@powersync/cli-core': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-schemas': 0.9.6(babel-plugin-macros@3.1.0)
-      '@powersync/service-schema': 1.21.0
+      '@powersync/cli-core': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-schemas': 0.10.0(babel-plugin-macros@3.1.0)
+      '@powersync/service-schema': 1.22.0
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
       yaml: 2.9.0
     transitivePeerDependencies:
@@ -3928,10 +3928,10 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  '@powersync/cli-schemas@0.9.6(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-schemas@0.10.0(babel-plugin-macros@3.1.0)':
     dependencies:
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
-      '@powersync/service-schema': 1.21.0
+      '@powersync/management-types': 0.2.2(babel-plugin-macros@3.1.0)
+      '@powersync/service-schema': 1.22.0
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
       ajv: 8.20.0
       better-ajv-errors: 2.0.3(ajv@8.20.0)
@@ -3939,20 +3939,20 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@powersync/common@1.53.2':
+  '@powersync/common@1.54.0':
     dependencies:
       event-iterator: 2.0.0
       js-logger: 1.6.1
 
-  '@powersync/management-client@0.1.2(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
+  '@powersync/management-client@0.1.3(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
     dependencies:
       '@journeyapps-labs/common-sdk': 1.0.4(@types/json-schema@7.0.15)
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
+      '@powersync/management-types': 0.2.2(babel-plugin-macros@3.1.0)
     transitivePeerDependencies:
       - '@types/json-schema'
       - babel-plugin-macros
 
-  '@powersync/management-types@0.2.1(babel-plugin-macros@3.1.0)':
+  '@powersync/management-types@0.2.2(babel-plugin-macros@3.1.0)':
     dependencies:
       '@journeyapps-labs/micro-codecs': 1.0.3
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
@@ -3961,9 +3961,9 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@powersync/react@1.10.0(@powersync/common@1.53.2)(react@18.3.1)':
+  '@powersync/react@1.10.0(@powersync/common@1.54.0)(react@18.3.1)':
     dependencies:
-      '@powersync/common': 1.53.2
+      '@powersync/common': 1.54.0
       react: 18.3.1
 
   '@powersync/service-client@0.0.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
@@ -3978,9 +3978,9 @@ snapshots:
     dependencies:
       lossless-json: 2.0.11
 
-  '@powersync/service-schema@1.21.0': {}
+  '@powersync/service-schema@1.22.0': {}
 
-  '@powersync/service-sync-rules@0.36.0':
+  '@powersync/service-sync-rules@0.37.0':
     dependencies:
       '@powersync/service-jsonbig': 0.17.13
       '@syncpoint/wkx': 0.5.2
@@ -3999,10 +3999,10 @@ snapshots:
 
   '@powersync/sync-config-tools@0.1.2': {}
 
-  '@powersync/web@1.38.2(@journeyapps/wa-sqlite@1.7.0)(@powersync/common@1.53.2)':
+  '@powersync/web@1.38.3(@journeyapps/wa-sqlite@1.7.0)(@powersync/common@1.54.0)':
     dependencies:
       '@journeyapps/wa-sqlite': 1.7.0
-      '@powersync/common': 1.53.2
+      '@powersync/common': 1.54.0
       comlink: 4.4.2
       commander: 12.1.0
 
@@ -4216,9 +4216,9 @@ snapshots:
 
   '@types/node@15.14.9': {}
 
-  '@types/node@24.12.4':
+  '@types/node@24.13.2':
     dependencies:
-      undici-types: 7.16.0
+      undici-types: 7.18.2
 
   '@types/node@25.7.0':
     dependencies:
@@ -4733,7 +4733,7 @@ snapshots:
       process-warning: 5.0.0
       rfdc: 1.4.1
       secure-json-parse: 4.1.0
-      semver: 7.8.1
+      semver: 7.8.4
       toad-cache: 3.7.1
 
   fastq@1.20.1:
@@ -5125,14 +5125,14 @@ snapshots:
     dependencies:
       hosted-git-info: 7.0.2
       proc-log: 4.2.0
-      semver: 7.8.1
+      semver: 7.8.4
       validate-npm-package-name: 5.0.1
 
   npm-run-path@5.3.0:
     dependencies:
       path-key: 4.0.0
 
-  npm@11.16.0: {}
+  npm@11.17.0: {}
 
   oauth4webapi@3.8.6: {}
 
@@ -5258,7 +5258,7 @@ snapshots:
 
   powershell-utils@0.1.0: {}
 
-  powersync@0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0):
+  powersync@0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0):
     dependencies:
       '@fastify/cors': 10.1.0
       '@inquirer/prompts': 7.10.1(@types/node@25.7.0)
@@ -5267,14 +5267,14 @@ snapshots:
       '@oclif/plugin-autocomplete': 3.2.50
       '@oclif/plugin-commands': 4.1.57
       '@oclif/plugin-help': 6.2.50
-      '@oclif/plugin-plugins': 5.4.72
-      '@powersync/cli-core': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-plugin-config-edit': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-plugin-docker': 0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-schemas': 0.9.6(babel-plugin-macros@3.1.0)
-      '@powersync/management-client': 0.1.2(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
-      '@powersync/service-sync-rules': 0.36.0
+      '@oclif/plugin-plugins': 5.4.74
+      '@powersync/cli-core': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-plugin-config-edit': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-plugin-docker': 0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-schemas': 0.10.0(babel-plugin-macros@3.1.0)
+      '@powersync/management-client': 0.1.3(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/management-types': 0.2.2(babel-plugin-macros@3.1.0)
+      '@powersync/service-sync-rules': 0.37.0
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
       '@powersync/sync-config-tools': 0.1.2
       bson: 7.2.0
@@ -5506,7 +5506,7 @@ snapshots:
 
   secure-json-parse@4.1.0: {}
 
-  semver@7.8.1: {}
+  semver@7.8.4: {}
 
   server-only@0.0.1: {}
 
@@ -5660,7 +5660,7 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  undici-types@7.16.0: {}
+  undici-types@7.18.2: {}
 
   undici-types@7.21.0: {}
 
