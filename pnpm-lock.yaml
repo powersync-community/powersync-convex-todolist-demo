@@ -18,8 +18,8 @@ importers:
         specifier: ^11.11.5
         version: 11.14.1(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1)
       '@journeyapps/wa-sqlite':
-        specifier: ^1.5.0
-        version: 1.7.0
+        specifier: ^1.7.2
+        version: 1.7.2
       '@mui/icons-material':
         specifier: ^5.15.15
         version: 5.18.0(@mui/material@5.18.0(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.28)(react@18.3.1)
@@ -30,14 +30,14 @@ importers:
         specifier: ^6.19.6
         version: 6.20.4(@mui/material@5.18.0(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@mui/system@5.18.0(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react@18.3.1))(@types/react@18.3.28)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@powersync/common':
-        specifier: ^1.53.2
-        version: 1.53.2
+        specifier: ^2.0.0
+        version: 2.0.0
       '@powersync/react':
-        specifier: ^1.10.0
-        version: 1.10.0(@powersync/common@1.53.2)(react@18.3.1)
+        specifier: ^2.0.0
+        version: 2.0.0(@powersync/common@2.0.0)(react@18.3.1)
       '@powersync/web':
-        specifier: ^1.38.2
-        version: 1.38.2(@journeyapps/wa-sqlite@1.7.0)(@powersync/common@1.53.2)
+        specifier: ^2.0.0
+        version: 2.0.0(@journeyapps/wa-sqlite@1.7.2)(@powersync/common@2.0.0)(@powersync/shared-internals@1.0.1)
       convex:
         specifier: ^1.40.0
         version: 1.40.0(react@18.3.1)
@@ -100,8 +100,8 @@ importers:
         specifier: ^1.52.0
         version: 1.60.0
       powersync:
-        specifier: ^0.9.6
-        version: 0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
+        specifier: ^0.10.0
+        version: 0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
       prettier:
         specifier: ^3.2.5
         version: 3.8.3
@@ -595,8 +595,8 @@ packages:
   '@fastify/error@4.2.0':
     resolution: {integrity: sha512-RSo3sVDXfHskiBZKBPRgnQTtIqpi/7zhJOEmAxCiBcM7d0uwdGdxLlsCaLzGs8v8NnxIRlfG0N51p5yFaOentQ==}
 
-  '@fastify/fast-json-stringify-compiler@5.0.3':
-    resolution: {integrity: sha512-uik7yYHkLr6fxd8hJSZ8c+xF4WafPK+XzneQDPU+D10r5X19GW8lJcom2YijX2+qtFF1ENJlHXKFM9ouXNJYgQ==}
+  '@fastify/fast-json-stringify-compiler@5.1.0':
+    resolution: {integrity: sha512-PxcYtKLbQ8Z+yApiqjK8FwxIwvEj38k2OiLc17u8dkJSlmfi2wHHPaSnaoqBPQqtvF8YVsDgDpP2snDCfFrpfw==}
 
   '@fastify/forwarded@3.0.1':
     resolution: {integrity: sha512-JqDochHFqXs3C3Ml3gOY58zM7OqO9ENqPo0UqAjAjH8L01fRZqwX9iLeX34//kiJubF7r2ZQHtBRU36vONbLlw==}
@@ -745,11 +745,11 @@ packages:
       '@types/node':
         optional: true
 
-  '@journeyapps-labs/common-sdk@1.0.4':
-    resolution: {integrity: sha512-KNzIuYftc8+7qHGWkUnhJKfIBGx7Stbmk66vdhuCkZyIGKrmaqTQzbVDHUyBS/SO+2+K5T2W2QfSVT5zHij99A==}
+  '@journeyapps-labs/common-sdk@1.0.6':
+    resolution: {integrity: sha512-U1nMBz//cP+WeZRNz8opuoKInveEVI+Kf/0Isav/Gn+veuD02fcxPYQCGYNomvoAFNMDcF3GMLTIWg4uHF6XDg==}
 
-  '@journeyapps-labs/common-utils@1.0.1':
-    resolution: {integrity: sha512-9P1f++wHSveqMQIWulLdGnDgvMdEqXP+j8eIscDm2bAuiMCIbij856AQgdrG0mQPPhL5SlUNlSGrfdKfhul2QA==}
+  '@journeyapps-labs/common-utils@1.0.2':
+    resolution: {integrity: sha512-6TcQM8CwvV0YAaMESBsR+pXO9HXI3xXE6kuEF057g9qtYWcyhaVsC2DNLoZaAIrpe5jaMduVnTaR4ENrMB+VKA==}
 
   '@journeyapps-labs/micro-codecs@1.0.3':
     resolution: {integrity: sha512-n1Du6wzfrumzUpjSeAl54jHEJYt4Tb1w12L9zA6hiibvOJAhwEfetzmbFEdD8gnS1mQhcHXzSZFImlBRZe+prA==}
@@ -763,8 +763,8 @@ packages:
   '@journeyapps-labs/micro-streaming@1.0.2':
     resolution: {integrity: sha512-CdgWC817TmbTof7IL6Oy0hCF1KCa6RXogh2uEbOYRNz+XwC1q3KQeChp38qQXvaZZtqdIsiMlZGiGGa638eTFw==}
 
-  '@journeyapps/wa-sqlite@1.7.0':
-    resolution: {integrity: sha512-xQZ670aKDo4FWxIFpLqY0AGDpURr09aYIO08UkLdWvFw8C018nCiqY0ILJudGRhRdXORhv7K2xD2OXZ2QxU39w==}
+  '@journeyapps/wa-sqlite@1.7.2':
+    resolution: {integrity: sha512-EVRMzqHtHgJBFcTGOgQ5/YlxrYFSXLFFztC5yo6+jQx2mqFR+a1kkLV4IirquiBzIonjmYXfBtvZ26fmI8r9Nw==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -882,24 +882,24 @@ packages:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
 
-  '@oclif/core@4.11.4':
-    resolution: {integrity: sha512-URwiQ5ALx/sJ2iH4vzXEd+H4K6NAI7LRs6Jag3hrgKEpGmaE6alfRC8qjO4GIgb6A3ACaJumqP9twi/M9ywdHQ==}
+  '@oclif/core@4.13.0':
+    resolution: {integrity: sha512-j3NKgXE3qd0gvSYsCqDLb3VhW5KEg030VQhMnv5c0qNzPp6jBmF7cCDIQG4ROZIOqEfGbUoDDMAAzaC30vV99g==}
     engines: {node: '>=18.0.0'}
 
-  '@oclif/plugin-autocomplete@3.2.50':
-    resolution: {integrity: sha512-SQRIJSYue/1tIn7X55W/97gTb8UkSoHeFAcBng2r2YMJyWj8uB1DtFl28D8BDXPQXPTiPK89hQGejoT7RdkR2w==}
+  '@oclif/plugin-autocomplete@3.2.54':
+    resolution: {integrity: sha512-1FsvWR/T4UAcydM7JJgl1tn697Z51S+jLNL7Y/R8FXsU6HI/i9Ib+iSf0Vn+5Kjzm3iE1A6KzB5uz72Ic62ivg==}
     engines: {node: '>=18.0.0'}
 
-  '@oclif/plugin-commands@4.1.57':
-    resolution: {integrity: sha512-8BwSBLOPNZ0O4cpbcYztx2aP1JsE96/RTp4ykA5gzlo78O6W9x3GcSahjbkxY7Budlfdcxl4fzecqBZYY03wpw==}
+  '@oclif/plugin-commands@4.1.61':
+    resolution: {integrity: sha512-7Au6jxej61QoFHT/mAqrJhfexVav/dQRMlHMbQq+di6YBrnoZANmY+H8ADRN251PsIX+ENEXMWLvggbs3ExuCw==}
     engines: {node: '>=18.0.0'}
 
-  '@oclif/plugin-help@6.2.50':
-    resolution: {integrity: sha512-rNCG4hUm+kPXFbhJfAVk/fZ3OdWJYwBDASlyX8CqOLP0MssjIGl7iEgfZz7TMuZFa+KucupKU5NRSc0KWfPTQA==}
+  '@oclif/plugin-help@6.2.55':
+    resolution: {integrity: sha512-IamFqLPoD8KTZbGSAu24EFe2kNibMrL/WA8+4EvnbdkYqZGUcizVqeXUIxzns3SES99wgqOtsK3DtLB3V3kIJQ==}
     engines: {node: '>=18.0.0'}
 
-  '@oclif/plugin-plugins@5.4.72':
-    resolution: {integrity: sha512-eZ9BWmKzO8BomPLbAcfYHUSm8gxgxYvyF/yeDIycDfxvY/hHA0ibqdQ6UBNi7lzuVOoWi4VmkY3wnvdXX3Fo1g==}
+  '@oclif/plugin-plugins@5.4.86':
+    resolution: {integrity: sha512-znwK8zjnhg/ECQwLW8hhmPd/FBTcg+XhesxZfhpBohfIK934YokoiHJ4qwGb5ccaxQ6xV7ihpfJBy9tcNlkK4Q==}
     engines: {node: '>=18.0.0'}
 
   '@oclif/table@0.5.9':
@@ -933,35 +933,35 @@ packages:
   '@popperjs/core@2.11.8':
     resolution: {integrity: sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==}
 
-  '@powersync/cli-core@0.9.6':
-    resolution: {integrity: sha512-iBqK0tNa4kpqovO2KoeSrYxAQD8WS2a8jOhZFvAq2XdUZrYHv9C4DxS6GKialyoXO2AeMfZVLRalV4HSuJdUCw==}
+  '@powersync/cli-core@0.10.0':
+    resolution: {integrity: sha512-plp3ELNokbkVyWzn8xX9OqRh9MXtJWdVhem5ejW201GI+drnpL46RARRfQAgM0IsMugoA/3heZGPhb1jWVvbMg==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/cli-plugin-config-edit@0.9.6':
-    resolution: {integrity: sha512-g+XKp8kuc95102t8r/zk4kLJUI/WfIVQzqn8/qfXwk9rW2rz5bLhdkSiPA+ynA/XjdnOJTRs8NKDQoIr0jnK0A==}
+  '@powersync/cli-plugin-config-edit@0.10.0':
+    resolution: {integrity: sha512-swhPH+SZQW8VaCKHoWIOqMzmswDb2BDV5vOHa4p8P4lasamhrq/OlnMiGZtt2j2Qx55+Hqfjr/hHR6A0oexBGw==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/cli-plugin-docker@0.9.6':
-    resolution: {integrity: sha512-47PcHTT/T252cIrNZ/mnaSmHsC+MlNuR7a34tHLW47zfMSWRDJS5m7tekqB9mTr4Qz1280mMi1ezwhMzIHwcqA==}
+  '@powersync/cli-plugin-docker@0.10.0':
+    resolution: {integrity: sha512-btxkNhYb9dTF+eNghp7PKvqWjMDUP8/oC6gFMLwhJhH7/rknt9MPo503BqYwz8dkWrW0CTz5Gpxm7i2FMISPMw==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/cli-schemas@0.9.6':
-    resolution: {integrity: sha512-uFAOyvQyy6HyCMtdr/o2B3CSOhiSMDvlayxOBO9SNi5Qs/oPh1k3F7fKHqI8/wabZOeeydy0upoKXJejNtb8cA==}
+  '@powersync/cli-schemas@0.10.0':
+    resolution: {integrity: sha512-/eA5YhHx4Li80vctfpKfHRSPcHNf8D8HZU1YUIIACWVElhBxZUY5zmSKhVPSXLFUQy7jri43ubd3Diss+KaqKA==}
     engines: {node: '>=18.0.0'}
 
-  '@powersync/common@1.53.2':
-    resolution: {integrity: sha512-y+GtaLL4imFIWOatErIAEozNZPcIkAcA24c2Mso124ZFStOEeP8LJTSMDxPhyK14mzSnBk2dSjrOAjNz7m2B8g==}
+  '@powersync/common@2.0.0':
+    resolution: {integrity: sha512-GuWmk0w0Y6I1HDwX4uGFzzw1e4E4bkvDSSCpVikdTEIk1xcW5NNnqTX8xfDheZdoQZunm/XushrR/LsIp1Yc/g==}
 
-  '@powersync/management-client@0.1.2':
-    resolution: {integrity: sha512-EwiIC/ZsPKX380J4LDMCPCjhqBEuXWt3XtSupgEqIf77y+O+0/gytrmsLVDRzqIEO997El+wRyzz5JHqPnRuFQ==}
+  '@powersync/management-client@0.1.6':
+    resolution: {integrity: sha512-BHTvsLYPOdS6m+VGe01jPwPcLWvYaTvZGWotuYbUaln04VQHrYXEqYUUgO5AnZ7WfcXIEf6Wi2R1nvxEWygBaQ==}
 
-  '@powersync/management-types@0.2.1':
-    resolution: {integrity: sha512-WbqAz9OyFwHLtrcBWpiieVKcTkp9tieZFa1mielFKmaFgLTEGSLuzWrFveCwCt9ZFnYo+G/vfSQkyXcK8sQtfg==}
+  '@powersync/management-types@0.2.5':
+    resolution: {integrity: sha512-WbML6fSBF0ZK7mUfTTjbPY6oquvz4qQ/x6aW8pnKM471Z8BJRXIfTzIKJS3CI2/gvuNzDpJBDZRPzt5mcF0gjA==}
 
-  '@powersync/react@1.10.0':
-    resolution: {integrity: sha512-orM29qocbF8zYTBM27j9nPNztyplpbNVaw8djpqxl8N2wESqHTbHOKpatg+Fa5aofgjzmrkiGwevJvCbiWYYWQ==}
+  '@powersync/react@2.0.0':
+    resolution: {integrity: sha512-HCIhyGRWOVjWOEyLfDhFCHhVmchtzNFIP0RKKjCsXiCr9pCfmuE5FHtI5LR5BdqgrVn0n0RcpH8LbGyxP8iVxg==}
     peerDependencies:
-      '@powersync/common': ^1.51.0
+      '@powersync/common': ^2.0.0
       react: '*'
 
   '@powersync/service-client@0.0.6':
@@ -970,24 +970,31 @@ packages:
   '@powersync/service-jsonbig@0.17.13':
     resolution: {integrity: sha512-S90x8xgYYaiNBi6pnBbSxqiZlXUhEDb10HfTs5maLPVYIlDKXG5YlhP1DVv/csFNCuIuMC1F5ABXnN2rNjfajg==}
 
-  '@powersync/service-schema@1.21.0':
-    resolution: {integrity: sha512-m5QfEwOMk8Gu+6qNeWqS9RaNDNL8WQb3kaeMyo98egpasWPeQzD2BE1nhzJLpbsVSV9WchnNDDr1jRikvnRjLg==}
+  '@powersync/service-schema@1.23.3':
+    resolution: {integrity: sha512-Fv6rGzCfsU8YyGeuEgHtHgBDbKe8KUqQqDprdr3cMBTi5YS6cTHKBORaVJJv3X4+7Hvr7ZoY/BKW2QGcsL5sBA==}
 
-  '@powersync/service-sync-rules@0.36.0':
-    resolution: {integrity: sha512-WlV4pOK1QwsM+6Bvy5Vkq04xmb0E1FcbWgqnQcbVJpKnSGul8osRDoIC/2JSNOauwxTqNXf0Ec8n6tzD9SSWOQ==}
+  '@powersync/service-sync-rules@0.37.0':
+    resolution: {integrity: sha512-9uGwM3EPI4DZfabClth1nDikiqerlKhiG+uS/oie4yUxk6VZGua0UsgfZSGSsulBeiHomzTSQ5MiwIT2KnRzPw==}
 
   '@powersync/service-types@0.15.2':
     resolution: {integrity: sha512-GXQqCuTME+S1nV9CLbxtgYuAtMGFFLkDubm+DRTNGQqur8wBVzJp3haHCHFBVJ03Bhec+K7AIrB6CTii7b/HJg==}
 
-  '@powersync/sync-config-tools@0.1.2':
-    resolution: {integrity: sha512-/K/FgVRvOLPZgREKHHf4C9WZ7macygzVSuqW2GvLHaFjbRaEtSgENrCqF06+JdPP14UxkrPkLCyqXfpj9yNVAQ==}
+  '@powersync/service-types@0.16.1':
+    resolution: {integrity: sha512-XfNC8IfHrklb/36w5SdZoP/aqDXVf+CLIMBX/rpiVDhREV+hK3sKmmpZB4FqIxQHU0XzcA6ErZRTl+Dx1/iWsA==}
 
-  '@powersync/web@1.38.2':
-    resolution: {integrity: sha512-lAHpqTnywK/wy120HSS2O8IRSYYXDAVJV8opGGOcBQZwbCB1h8vHk4vJDyJ012iWq6onUJHnQOD95KHzGRR+pw==}
+  '@powersync/shared-internals@1.0.1':
+    resolution: {integrity: sha512-0IIuZbDwLEIaSAzvp8z8+CrjKnjja6BPv9WMtF1eExQVTBVOx1TXK4E3iLrEdLceByRcSFlQ0TmPNkPRe5BDow==}
+
+  '@powersync/sync-config-tools@0.1.3':
+    resolution: {integrity: sha512-+/kH6DfIwNs1MqWTr1oeo+qnbz8MtIqVRVG2ZMW5ZM4jxf5GhlcDLEqJQrDo7K70OmOfwbn6mL+BOS1sigQepw==}
+
+  '@powersync/web@2.0.0':
+    resolution: {integrity: sha512-tVtvr052kTv2dBm49YI1jMYZ/eHPLNmy9PyioRANq1DB4+EvRkodgSRu5gGt3GOerPWSCJsvoAmtdR/SUdKUTA==}
     hasBin: true
     peerDependencies:
       '@journeyapps/wa-sqlite': ^1.5.0
-      '@powersync/common': ^1.53.2
+      '@powersync/common': ^2.0.0
+      '@powersync/shared-internals': ^1.0.1
 
   '@remix-run/router@1.23.2':
     resolution: {integrity: sha512-Ic6m2U/rMjTkhERIa/0ZtXJP17QUi2CbWE7cqx4J58M8aA3QTfW+2UlQ4psvTX9IO1RfNVhK3pcpdjej7L+t2w==}
@@ -1284,8 +1291,8 @@ packages:
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
 
-  '@types/express-serve-static-core@5.1.1':
-    resolution: {integrity: sha512-v4zIMr/cX7/d2BpAEX3KNKL/JrT1s43s96lLvvdTmza1oEvDudCqK9aF/djc/SWgy8Yh0h30TZx5VpzqFCxk5A==}
+  '@types/express-serve-static-core@5.1.2':
+    resolution: {integrity: sha512-d3KvEXBSo/lOAMc2u6fkyDHBvetBHeqD7wm/AcXfLpSOQwlmG9D/aQ0SFswVjv05p7ullQS7Mjohj6/VdbZuTg==}
 
   '@types/express@5.0.6':
     resolution: {integrity: sha512-sKYVuV7Sv9fbPIt/442koC7+IIwK5olP1KWeD88e/idgoJqDm3JV/YUiPwkoKK92ylff2MGxSz1CSjsXelx0YA==}
@@ -1304,8 +1311,8 @@ packages:
   '@types/node@15.14.9':
     resolution: {integrity: sha512-qjd88DrCxupx/kJD5yQgZdcYKZKSIGBVDIBE1/LTGcNm3d2Np/jxojkdePDdfnBHJc5W7vSMpbJ1aB7p/Py69A==}
 
-  '@types/node@24.12.4':
-    resolution: {integrity: sha512-GUUEShf+PBCGW2KaXwcIt3Yk+e3pkKwWKb9GSyM9WQVE+ep2jzmHdGsHzu4wgcZy5fN9FBdVzjpBQsYlpfpgLA==}
+  '@types/node@24.13.3':
+    resolution: {integrity: sha512-Dh8vAsV36ig5wa9OX4pXvMc9D3Veibfw2wix0CUwYODLD8nkj9UsLjASr49nPg+2eKzxhBV+v7L8pXvT4e639Q==}
 
   '@types/node@25.7.0':
     resolution: {integrity: sha512-z+pdZyxE+RTQE9AcboAZCb4otwcrvgHD+GlBpPgn0emDVt0ohrTMhAwlr2Wd9nZ+nihhYFxO2pThz3C5qSu2Eg==}
@@ -1473,8 +1480,8 @@ packages:
     resolution: {integrity: sha512-ooviqdwwgfIfNmDwo94wlshcdzfO64XV0Cg6oDsDYBJfITDz1EngD2z7DkbvCWn+XIMsIqW27sEVF6qcpJrRcg==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  avvio@9.2.0:
-    resolution: {integrity: sha512-2t/sy01ArdHHE0vRH5Hsay+RtCZt3dLPji7W7/MMOCEgze5b7SNDC4j5H6FnVgPkI1MTNFGzHdHrVXDDl7QSSQ==}
+  avvio@9.3.0:
+    resolution: {integrity: sha512-g2tQ7LE7oOSqDfwEm3M+ZCMTJc7KiZCdJ4UwyZJb5ckTKyYu50OYmvv0mCFXPuYXoM4zkSt8zM9XQ9KCvxA74A==}
 
   babel-plugin-macros@3.1.0:
     resolution: {integrity: sha512-Cg7TFGpIr01vOQNODXOOaGz2NpCU5gl8x1qJFbb6hbZxR7XrcE2vtbAsTAbJ7/xwJtUuJEw8K8Zr/AE0LHlesg==}
@@ -1497,12 +1504,12 @@ packages:
     resolution: {integrity: sha512-QxD8cf2eVqJOOz63z6JIN9BzvVs/dlySa5HGSBH5xtR8dPteIRQnBxxKqkNTiT6jbDTF6jAfrd4oMcND9RGbQg==}
     engines: {node: '>=0.6'}
 
-  brace-expansion@2.1.1:
-    resolution: {integrity: sha512-WR1cURNjuvBLMZBMbqM0UoE+WAfdUcEV1ccD8PVBVOI+Z3ND4+SZbN8RsfT2bMuG1qwz5RFvPukSZm5fF2D5eA==}
+  brace-expansion@2.1.2:
+    resolution: {integrity: sha512-w5JZcKgdhDOgOwm8H+KgbosopHMuGcl6qbulwjtz3SM7I7P3yW1eAjzMPLrIE+NQ9vjgANKHWeMHnrT0OXW1oA==}
 
-  brace-expansion@5.0.6:
-    resolution: {integrity: sha512-kLpxurY4Z4r9sgMsyG0Z9uzsBlgiU/EFKhj/h91/8yHu0edo7XuixOIH3VcJ8kkxs6/jPzoI6U9Vj3WqbMQ94g==}
-    engines: {node: 18 || 20 || >=22}
+  brace-expansion@5.0.8:
+    resolution: {integrity: sha512-JZyDyq3D4AUifKTPOB7DELf6XsB3WdPuNxCtob1vFXPsSXhdAiHBWJ/tJ8HAc9aH84BK+5JFZLNkJKx3G9kzQg==}
+    engines: {node: 20 || >=22}
 
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
@@ -1512,8 +1519,8 @@ packages:
     resolution: {integrity: sha512-WIsKqkSC0ABoBJuT1LEX+2HEvNmNKKgnTAyd0fL8qzK4SH2i9NXg+t08YtdZp/V9IZ33cxe3iV4yM0qg8lMQng==}
     engines: {node: '>=16.20.1'}
 
-  bson@7.2.0:
-    resolution: {integrity: sha512-YCEo7KjMlbNlyHhz7zAZNDpIpQbd+wOEHJYezv0nMYTn4x31eIUM2yomNNubclAt63dObUzKHWsBLJ9QcZNSnQ==}
+  bson@7.3.1:
+    resolution: {integrity: sha512-h/C0qe6857pQhcSJHLfsR1uYGj98Ge3wKAD3Ed9KqH3wcVh+BM4Jq4xISD7vs9OPuT07n+q3QQVjslJ286j6ag==}
     engines: {node: '>=20.19.0'}
 
   bundle-name@4.1.0:
@@ -1543,8 +1550,8 @@ packages:
   change-case@5.4.4:
     resolution: {integrity: sha512-HRQyTk2/YPEkt9TnUPbOpr64Uw3KOicFWPVBb+xiHvd6eBx/qPr9xqfBFDT8P2vWsvvz4jbEkfDe71W3VyNu2w==}
 
-  chardet@2.1.1:
-    resolution: {integrity: sha512-PsezH1rqdV9VvyNhxxOW32/d75r01NY7TQCmOqomRo15ZSOKbpTFVsfjghxo6JloQUCGnH4k1LGu0R4yCLlWQQ==}
+  chardet@2.2.0:
+    resolution: {integrity: sha512-rddelWYNPRrXq6PtNEN2S3f6t9ILzvqaN5pVgi4kqt9jHQaXIial9PznB5iSPVlQSLNaaH22ItWz3EJtQ10+OA==}
 
   check-error@2.1.3:
     resolution: {integrity: sha512-PAJdDJusoxnwm1VwW07VWwUN1sl7smmC3OKggvndJFadxxDRyFJBX/ggnu/KE4kQAB7a3Dp8f/YXC1FlUprWmA==}
@@ -1776,9 +1783,6 @@ packages:
   estree-walker@3.0.3:
     resolution: {integrity: sha512-7RUKfXgSMMkzt6ZuXmqapOurLGPPfgj6l9uRZ7lRGolvk0y2yocc35LdcxKC5PQZdn2DMqioAQ2NoWcrTKmm6g==}
 
-  event-iterator@2.0.0:
-    resolution: {integrity: sha512-KGft0ldl31BZVV//jj+IAIGCxkvvUkkON+ScH6zfoX+l+omX6001ggyRSpI0Io2Hlro0ThXotswCtfzS8UkIiQ==}
-
   eventemitter3@5.0.4:
     resolution: {integrity: sha512-mlsTRyGaPBjPedk6Bvw+aqbsXDtoAyAzm5MO7JgU+yVRyMQ5O8bD4Kcci7BS85f93veegeCPkL8R4GLClnjLFw==}
 
@@ -1796,20 +1800,23 @@ packages:
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
-  fast-json-stringify@6.4.0:
-    resolution: {integrity: sha512-ibRCQ0GZKJIQ+P3Et1h0LhPgp3PMTYk0MH8O+kW3lNYsvmaQww5Nn3f1jf73Q0jR1Yz3a1CDP4/NZD3vOajWJQ==}
+  fast-json-stringify@7.0.1:
+    resolution: {integrity: sha512-eRSayARSbbwlBjpP4vnTTIRD5QPcIrmihPxDeN1DtKnHPg66UuJLx+8hlK1kaFdjvzyQ/dzALoi4vwAQ+T+iZA==}
 
   fast-querystring@1.1.2:
     resolution: {integrity: sha512-g6KuKWmFXc0fID8WWH0jit4g0AGBoJhCkJMb1RmbsSEUNvQ+ZC8D6CUZ+GtF8nMzSPXnhiePyyqqipzNNEnHjg==}
 
-  fast-uri@3.1.2:
-    resolution: {integrity: sha512-rVjf7ArG3LTk+FS6Yw81V1DLuZl1bRbNrev6Tmd/9RaroeeRRJhAt7jg/6YFxbvAQXUCavSoZhPPj6oOx+5KjQ==}
+  fast-uri@3.1.4:
+    resolution: {integrity: sha512-8JnbkQ4juDyvYs4mgFGQqg4yCYtFDtUtmp2QIQq11ZZe5CFQ5wcqm1rqDgAh/QdMySuBnPzMUiJUNZG5N/AiQw==}
+
+  fast-uri@4.1.1:
+    resolution: {integrity: sha512-YPOs1zD5TG2+EZt+r88LwF6mclA7TPkpwMP7ZN3TO2HiHS8TXvq7QA/17iJsV9dubcLo/f8eEYqMBruyQV21hQ==}
 
   fastify-plugin@5.1.0:
     resolution: {integrity: sha512-FAIDA8eovSt5qcDgcBvDuX/v0Cjz0ohGhENZ/wpc3y+oZCY2afZ9Baqql3g/lC+OHRnciQol4ww7tuthOb9idw==}
 
-  fastify@5.8.5:
-    resolution: {integrity: sha512-Yqptv59pQzPgQUSIm87hMqHJmdkb1+GPxdE6vW6FRyVE9G86mt7rOghitiU4JHRaTyDUk9pfeKmDeu70lAwM4Q==}
+  fastify@5.10.0:
+    resolution: {integrity: sha512-A9L0ziuWGQHgEEVgF3davQ9vbD93IuX+lo2IsxapQmu5b/Y/ynn9m9K5JHt9dvyJXOFc5iN0Zk5GHEOqnzhWjg==}
 
   fastq@1.20.1:
     resolution: {integrity: sha512-GGToxJ/w1x32s/D2EKND7kTil4n8OVk/9mycTc4VDza13lOvpUZTGX3mFSCtV9ksdGBVzvsyAVLM6mHFThxXxw==}
@@ -1830,8 +1837,8 @@ packages:
     resolution: {integrity: sha512-YsGpe3WHLK8ZYi4tWDg2Jy3ebRz2rXowDxnld4bkQB00cc/1Zw9AWnC0i9ztDJitivtQvaI9KaLyKrc+hBW0yg==}
     engines: {node: '>=8'}
 
-  find-my-way@9.6.0:
-    resolution: {integrity: sha512-Zf4Xve4RymLl7NgaavNebZ01joJ8MfVerOG43wy7SHLO+r+K0C6d/SE0BiR7AV5V1VOCFlOP7ecdo+I4qmiHrQ==}
+  find-my-way@9.7.0:
+    resolution: {integrity: sha512-f2JHn75x2JlwUwLenZypgczR7YWMb/uO9BvUXtus+JMgkbIkLADd38cI4EiV+OQqrGo1Zlq6V8wnqMJ8e62wUQ==}
     engines: {node: '>=20'}
 
   find-root@1.1.0:
@@ -1902,8 +1909,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  iconv-lite@0.7.2:
-    resolution: {integrity: sha512-im9DjEDQ55s9fL4EYzOAv0yMqmMBSZp6G0VvFyTMPKWxiSBHUj9NW/qqLmXUwXrrM7AvqSlTCfvqRb0cM8yYqw==}
+  iconv-lite@0.7.3:
+    resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
     engines: {node: '>=0.10.0'}
 
   import-fresh@3.3.1:
@@ -2021,8 +2028,8 @@ packages:
   jose@5.10.0:
     resolution: {integrity: sha512-s+3Al/p9g32Iq+oqXxkW//7jk2Vig6FF1CFqzVXoTUXt2qz89YWbL+OwS17NFYEvxC35n0FKeGO2LGYSxeM2Gg==}
 
-  jose@6.2.3:
-    resolution: {integrity: sha512-YYVDInQKFJfR/xa3ojUTl8c2KoTwiL1R5Wg9YCydwH0x0B9grbzlg5HC7mMjCtUJjbQ/YnGEZIhI5tCgfTb4Hw==}
+  jose@6.2.4:
+    resolution: {integrity: sha512-N8acGzVsQy6M/fjFcxtysNc4Q379TcM5dM/qKkNtsHFji88yANnXTr7BLeP75iPnFwBfQzM/jg2BZ9+HZrHCZA==}
 
   js-logger@1.6.1:
     resolution: {integrity: sha512-yTgMCPXVjhmg28CuUH8CKjU+cIKL/G+zTu4Fn4lQxs8mRFH/03QTNvEFngcxfg/gRDiQAOoyCKmMTOm9ayOzXA==}
@@ -2033,8 +2040,8 @@ packages:
   js-tokens@9.0.1:
     resolution: {integrity: sha512-mxa9E9ITFOt0ban3j6L5MpjwegGz6lBQmM1IJkWeBZGcMxto50+eWdjC/52xDbS2vy0k7vIMK0Fe2wfL9OQSpQ==}
 
-  js-yaml@4.2.0:
-    resolution: {integrity: sha512-ePWsvanv0DWuDRsW8dnt+R4jQ31SCRCQ7hhNcPXZPsoBZiemuZNYGf7adZdqX2D86j6rvKp3RpCxVTSb8WQlOw==}
+  js-yaml@4.3.0:
+    resolution: {integrity: sha512-1td788aAnnZ5qs7V2QIRl1owjtYpbKt749Y3xauqQgwIIGF/xXWz1wMTEBx5O3LK3lXLVuqXPdPxj2BoFHaW9Q==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -2273,8 +2280,8 @@ packages:
     resolution: {integrity: sha512-ppwTtiJZq0O/ai0z7yfudtBpWIoxM8yE6nHi1X47eFR2EWORqfbu6CnPlNsjeN683eT0qG6H/Pyf9fCcvjnnnQ==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  npm@11.16.0:
-    resolution: {integrity: sha512-A74XL8OxmcegZDMWPkWb5bEQppg8HdYwW3rBD2sPoS4UQHVajfaxBkqyzLeJ3wR0kZ+5xoTjItxXaF7eIXUsyw==}
+  npm@11.18.0:
+    resolution: {integrity: sha512-T67M4L5wNm0cZ7EBLErcEkY1SmzEW/WJ+SADBzsFUY1UdAPfFHXFQtZ6SEXiK0+vzXysCvAsepbMaBTwnrAD+w==}
     engines: {node: ^20.17.0 || >=22.9.0}
     hasBin: true
     bundledDependencies:
@@ -2382,8 +2389,8 @@ packages:
     resolution: {integrity: sha512-smsWv2LzFjP03xmvFoJ331ss6h+jixfA4UUV/Bsiyuu4YJPfN+FIQGOIiv4w9/+MoHkfkJ22UIaQWRVFRfH6Vw==}
     engines: {node: '>=20'}
 
-  ora@9.4.0:
-    resolution: {integrity: sha512-84cglkRILFxdtA8hAvLNdMrtBpPNBTrQ9/ulg0FA7xLMnD6mifv+enAIeRmvtv+WgdCE+LPGOfQmtJRrVaIVhQ==}
+  ora@9.4.1:
+    resolution: {integrity: sha512-6VlU9MLXbjVQD04AZCMX28hVtA5bUoadvUqO76MUCVA0ilwJbMiHsITRPfyVm6p/BC0Av/BXMujx39WCe1LEqw==}
     engines: {node: '>=20'}
 
   package-up@5.0.0:
@@ -2441,6 +2448,10 @@ packages:
     resolution: {integrity: sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==}
     engines: {node: '>=12'}
 
+  picomatch@4.0.5:
+    resolution: {integrity: sha512-RvwwcruNjI1ncT5xRakeyS9Lf8lcItv34KD+aif+VH9kduAyfYBipGh12274xtenIPZ119/R9BdTBa8gAwSh0A==}
+    engines: {node: '>=12'}
+
   pidtree@0.6.0:
     resolution: {integrity: sha512-eG2dWTVw5bzqGRztnHExczNxt5VGsE6OwTeCG3fdUf9KBsZzO3R5OIIIzWR+iZA0NtZ+RDVdaoE2dK1cn6jH4g==}
     engines: {node: '>=0.10'}
@@ -2474,8 +2485,8 @@ packages:
     resolution: {integrity: sha512-dM0jVuXJPsDN6DvRpea484tCUaMiXWjuCn++HGTqUWzGDjv5tZkEZldAJ/UMlqRYGFrD/etByo4/xOuC/snX2A==}
     engines: {node: '>=20'}
 
-  powersync@0.9.6:
-    resolution: {integrity: sha512-EoXlqOTKnhtenH45p3XL1s/PJKGzqH3ZGcbi1eLEgxfo/s0Yvy45/jRZrr3PoOiBCyer3CPdiSeJhccm2cdM3g==}
+  powersync@0.10.0:
+    resolution: {integrity: sha512-c9ZH6XwsYcXsuQFqDfbla+kzaY5/WO4LtYzJfiK77us5lgt3cyhtysz+dunR0KM0XBMvO0j98VKoIqX5H20Glg==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
@@ -2666,8 +2677,8 @@ packages:
   secure-json-parse@4.1.0:
     resolution: {integrity: sha512-l4KnYfEyqYJxDwlNVyRfO2E4NTHfMKAWdUuA8J0yve2Dz/E/PdBepY03RvyJpssIpRFwJoCD55wA+mEDs6ByWA==}
 
-  semver@7.8.1:
-    resolution: {integrity: sha512-rkVq3IXh+4FDGch+KwzX3aV9W3kO54GyEgpvBzSyctDA6Xtd7RJQV1xmXbeQp5v7+VzLOfVqiutSE6GICgPFvg==}
+  semver@7.8.5:
+    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2756,8 +2767,8 @@ packages:
     resolution: {integrity: sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==}
     engines: {node: '>=18'}
 
-  string-width@8.2.1:
-    resolution: {integrity: sha512-IIaP0g3iy9Cyy18w3M9YcaDudujEAVHKt3a3QJg1+sr/oX96TbaGUubG0hJyCjCBThFH+tFpcIyoUHUn1ogaLA==}
+  string-width@8.2.2:
+    resolution: {integrity: sha512-GaPUh5gfdrYzqeVNZvUfT23vYYxXzKYidUcnMtJg/3rxRV63EFZy3k6xfKlmfeJD0176lnUV/Usr3XcwSvFzpg==}
     engines: {node: '>=20'}
 
   strip-ansi@6.0.1:
@@ -2830,8 +2841,8 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
-  toad-cache@3.7.1:
-    resolution: {integrity: sha512-5DXWzE4Vz7xNHsv+xQ+MGfJYyC78Aok3tEr0MNwHoRf7vZnga1mQXZ4/Nsodld4VR6Wd+VhfmqnNrsRJyYPfrQ==}
+  toad-cache@3.7.4:
+    resolution: {integrity: sha512-m1TdR/rvT7kgGJZhspNtXdsdYk0fddFpJJFlG5s+UkPFo6lkLoZ3YLOaovPYjq1R75NP5JfeTlSHaOsE09peCg==}
     engines: {node: '>=20'}
 
   totalist@3.0.1:
@@ -2861,18 +2872,14 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  undici-types@7.16.0:
-    resolution: {integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==}
+  undici-types@7.18.2:
+    resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
 
   undici-types@7.21.0:
     resolution: {integrity: sha512-w9IMgQrz4O0YN1LtB7K5P63vhlIOvC7opSmouCJ+ZywlPAlO9gIkJ+otk6LvGpAs2wg4econaCz3TvQ9xPoyuQ==}
 
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
-
-  uuid@13.0.2:
-    resolution: {integrity: sha512-vzi9uRZ926x4XV73S/4qQaTwPXM2JBj6/6lI/byHH1jOpCzb0zDbfytgA9LcN/hzb2l7WQSQnxITOVx5un/wGw==}
-    hasBin: true
 
   uuid@14.0.0:
     resolution: {integrity: sha512-Qo+uWgilfSmAhXCMav1uYFynlQO7fMFiMVZsQqZRMIXp0O7rR7qjkj+cPvBHLgBqi960QCoo/PH2/6ZtVqKvrg==}
@@ -3053,8 +3060,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
+  ws@8.21.1:
+    resolution: {integrity: sha512-+0NTnW77fFN/DjQi6k/Sq/Yvk4Sgajw7urW8V+asjXnRgDs9gyGkdb7EzgfhA4goXsRIZKE28fzIXBHEzhuiWw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3099,8 +3106,8 @@ packages:
     resolution: {integrity: sha512-U/PBtDf35ff0D8X8D0jfdzHYEPFxAI7jJlxZXwCSez5M3190m+QobIfh+sWDWSHMCWWJN2AWamkegn6vr6YBTw==}
     engines: {node: '>=18'}
 
-  yoctocolors@2.1.2:
-    resolution: {integrity: sha512-CzhO+pFNo8ajLM2d2IW/R93ipy99LWjtwblvC1RsoSUMZgyLbYFr221TnSNT7GjGdYui6P459mw9JH/g/zW2ug==}
+  yoctocolors@2.2.0:
+    resolution: {integrity: sha512-xYqdZFUK/VYazNl/oCDYN+3WloWQwMfZxBoiNt6qNyk+xfOdi598muWE42rNZFp1kNOiqW936q5RhUdnpqElSg==}
     engines: {node: '>=18'}
 
   yoga-wasm-web@0.3.3:
@@ -3119,7 +3126,7 @@ snapshots:
   '@apidevtools/json-schema-ref-parser@14.2.1(@types/json-schema@7.0.15)':
     dependencies:
       '@types/json-schema': 7.0.15
-      js-yaml: 4.2.0
+      js-yaml: 4.3.0
 
   '@auth/core@0.37.4':
     dependencies:
@@ -3469,7 +3476,7 @@ snapshots:
     dependencies:
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
-      fast-uri: 3.1.2
+      fast-uri: 3.1.4
 
   '@fastify/cors@10.1.0':
     dependencies:
@@ -3478,9 +3485,9 @@ snapshots:
 
   '@fastify/error@4.2.0': {}
 
-  '@fastify/fast-json-stringify-compiler@5.0.3':
+  '@fastify/fast-json-stringify-compiler@5.1.0':
     dependencies:
-      fast-json-stringify: 6.4.0
+      fast-json-stringify: 7.0.1
 
   '@fastify/forwarded@3.0.1': {}
 
@@ -3545,8 +3552,8 @@ snapshots:
 
   '@inquirer/external-editor@1.0.3(@types/node@25.7.0)':
     dependencies:
-      chardet: 2.1.1
-      iconv-lite: 0.7.2
+      chardet: 2.2.0
+      iconv-lite: 0.7.3
     optionalDependencies:
       '@types/node': 25.7.0
 
@@ -3620,25 +3627,22 @@ snapshots:
     optionalDependencies:
       '@types/node': 25.7.0
 
-  '@journeyapps-labs/common-sdk@1.0.4(@types/json-schema@7.0.15)':
+  '@journeyapps-labs/common-sdk@1.0.6(@types/json-schema@7.0.15)':
     dependencies:
       '@journeyapps-labs/micro-errors': 1.0.1
       '@journeyapps-labs/micro-streaming': 1.0.2(@types/json-schema@7.0.15)
       '@types/node': 25.7.0
       agentkeepalive: 4.6.0
-      bson: 7.2.0
+      bson: 7.3.1
       lodash: 4.18.1
-      uuid: 13.0.2
     transitivePeerDependencies:
       - '@types/json-schema'
 
-  '@journeyapps-labs/common-utils@1.0.1':
-    dependencies:
-      uuid: 13.0.2
+  '@journeyapps-labs/common-utils@1.0.2': {}
 
   '@journeyapps-labs/micro-codecs@1.0.3':
     dependencies:
-      '@types/node': 24.12.4
+      '@types/node': 24.13.3
       bson: 6.10.4
       ts-codec: 1.3.0
 
@@ -3666,7 +3670,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/json-schema'
 
-  '@journeyapps/wa-sqlite@1.7.0': {}
+  '@journeyapps/wa-sqlite@1.7.2': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -3787,7 +3791,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.2
     optional: true
 
-  '@oclif/core@4.11.4':
+  '@oclif/core@4.13.0':
     dependencies:
       ansi-escapes: 4.3.2
       ansis: 3.17.0
@@ -3800,7 +3804,7 @@ snapshots:
       is-wsl: 2.2.0
       lilconfig: 3.1.3
       minimatch: 10.2.5
-      semver: 7.8.1
+      semver: 7.8.5
       string-width: 4.2.3
       supports-color: 8.1.1
       tinyglobby: 0.2.17
@@ -3808,18 +3812,18 @@ snapshots:
       wordwrap: 1.0.0
       wrap-ansi: 7.0.0
 
-  '@oclif/plugin-autocomplete@3.2.50':
+  '@oclif/plugin-autocomplete@3.2.54':
     dependencies:
-      '@oclif/core': 4.11.4
+      '@oclif/core': 4.13.0
       ansis: 3.17.0
       debug: 4.4.3(supports-color@8.1.1)
       ejs: 3.1.10
     transitivePeerDependencies:
       - supports-color
 
-  '@oclif/plugin-commands@4.1.57':
+  '@oclif/plugin-commands@4.1.61':
     dependencies:
-      '@oclif/core': 4.11.4
+      '@oclif/core': 4.13.0
       '@oclif/table': 0.5.9
       lodash: 4.18.1
       object-treeify: 4.0.1
@@ -3828,20 +3832,20 @@ snapshots:
       - react-devtools-core
       - utf-8-validate
 
-  '@oclif/plugin-help@6.2.50':
+  '@oclif/plugin-help@6.2.55':
     dependencies:
-      '@oclif/core': 4.11.4
+      '@oclif/core': 4.13.0
 
-  '@oclif/plugin-plugins@5.4.72':
+  '@oclif/plugin-plugins@5.4.86':
     dependencies:
-      '@oclif/core': 4.11.4
+      '@oclif/core': 4.13.0
       ansis: 3.17.0
       debug: 4.4.3(supports-color@8.1.1)
-      npm: 11.16.0
+      npm: 11.18.0
       npm-package-arg: 11.0.3
       npm-run-path: 5.3.0
       object-treeify: 4.0.1
-      semver: 7.8.1
+      semver: 7.8.5
       validate-npm-package-name: 5.0.1
       which: 4.0.0
       yarn: 1.22.22
@@ -3857,7 +3861,7 @@ snapshots:
       natural-orderby: 3.0.2
       object-hash: 3.0.0
       react: 18.3.1
-      string-width: 8.2.1
+      string-width: 8.2.2
       strip-ansi: 7.2.0
       wrap-ansi: 9.0.2
     transitivePeerDependencies:
@@ -3888,14 +3892,14 @@ snapshots:
 
   '@popperjs/core@2.11.8': {}
 
-  '@powersync/cli-core@0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-core@0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
     dependencies:
-      '@journeyapps-labs/common-sdk': 1.0.4(@types/json-schema@7.0.15)
+      '@journeyapps-labs/common-sdk': 1.0.6(@types/json-schema@7.0.15)
       '@journeyapps-labs/micro-errors': 1.0.1
-      '@oclif/core': 4.11.4
-      '@powersync/cli-schemas': 0.9.6(babel-plugin-macros@3.1.0)
-      '@powersync/management-client': 0.1.2(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
+      '@oclif/core': 4.13.0
+      '@powersync/cli-schemas': 0.10.0(babel-plugin-macros@3.1.0)
+      '@powersync/management-client': 0.1.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/management-types': 0.2.5(babel-plugin-macros@3.1.0)
       '@powersync/service-client': 0.0.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
       keychain: 1.5.0
       yaml: 2.9.0
@@ -3903,10 +3907,10 @@ snapshots:
       - '@types/json-schema'
       - babel-plugin-macros
 
-  '@powersync/cli-plugin-config-edit@0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-plugin-config-edit@0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
     dependencies:
-      '@oclif/core': 4.11.4
-      '@powersync/cli-core': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@oclif/core': 4.13.0
+      '@powersync/cli-core': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
       open: 11.0.0
       wait-port: 1.1.0
     transitivePeerDependencies:
@@ -3914,13 +3918,13 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  '@powersync/cli-plugin-docker@0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-plugin-docker@0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)':
     dependencies:
       '@inquirer/prompts': 7.10.1(@types/node@25.7.0)
-      '@oclif/core': 4.11.4
-      '@powersync/cli-core': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-schemas': 0.9.6(babel-plugin-macros@3.1.0)
-      '@powersync/service-schema': 1.21.0
+      '@oclif/core': 4.13.0
+      '@powersync/cli-core': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-schemas': 0.10.0(babel-plugin-macros@3.1.0)
+      '@powersync/service-schema': 1.23.3
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
       yaml: 2.9.0
     transitivePeerDependencies:
@@ -3928,10 +3932,10 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  '@powersync/cli-schemas@0.9.6(babel-plugin-macros@3.1.0)':
+  '@powersync/cli-schemas@0.10.0(babel-plugin-macros@3.1.0)':
     dependencies:
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
-      '@powersync/service-schema': 1.21.0
+      '@powersync/management-types': 0.2.5(babel-plugin-macros@3.1.0)
+      '@powersync/service-schema': 1.23.3
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
       ajv: 8.20.0
       better-ajv-errors: 2.0.3(ajv@8.20.0)
@@ -3939,36 +3943,33 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@powersync/common@1.53.2':
-    dependencies:
-      event-iterator: 2.0.0
-      js-logger: 1.6.1
+  '@powersync/common@2.0.0': {}
 
-  '@powersync/management-client@0.1.2(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
+  '@powersync/management-client@0.1.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
     dependencies:
-      '@journeyapps-labs/common-sdk': 1.0.4(@types/json-schema@7.0.15)
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
+      '@journeyapps-labs/common-sdk': 1.0.6(@types/json-schema@7.0.15)
+      '@powersync/management-types': 0.2.5(babel-plugin-macros@3.1.0)
     transitivePeerDependencies:
       - '@types/json-schema'
       - babel-plugin-macros
 
-  '@powersync/management-types@0.2.1(babel-plugin-macros@3.1.0)':
+  '@powersync/management-types@0.2.5(babel-plugin-macros@3.1.0)':
     dependencies:
       '@journeyapps-labs/micro-codecs': 1.0.3
-      '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
+      '@powersync/service-types': 0.16.1(babel-plugin-macros@3.1.0)
       bson: 6.10.4
       ts-codec: 1.3.0
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@powersync/react@1.10.0(@powersync/common@1.53.2)(react@18.3.1)':
+  '@powersync/react@2.0.0(@powersync/common@2.0.0)(react@18.3.1)':
     dependencies:
-      '@powersync/common': 1.53.2
+      '@powersync/common': 2.0.0
       react: 18.3.1
 
   '@powersync/service-client@0.0.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)':
     dependencies:
-      '@journeyapps-labs/common-sdk': 1.0.4(@types/json-schema@7.0.15)
+      '@journeyapps-labs/common-sdk': 1.0.6(@types/json-schema@7.0.15)
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
     transitivePeerDependencies:
       - '@types/json-schema'
@@ -3978,9 +3979,9 @@ snapshots:
     dependencies:
       lossless-json: 2.0.11
 
-  '@powersync/service-schema@1.21.0': {}
+  '@powersync/service-schema@1.23.3': {}
 
-  '@powersync/service-sync-rules@0.36.0':
+  '@powersync/service-sync-rules@0.37.0':
     dependencies:
       '@powersync/service-jsonbig': 0.17.13
       '@syncpoint/wkx': 0.5.2
@@ -3997,12 +3998,23 @@ snapshots:
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@powersync/sync-config-tools@0.1.2': {}
-
-  '@powersync/web@1.38.2(@journeyapps/wa-sqlite@1.7.0)(@powersync/common@1.53.2)':
+  '@powersync/service-types@0.16.1(babel-plugin-macros@3.1.0)':
     dependencies:
-      '@journeyapps/wa-sqlite': 1.7.0
-      '@powersync/common': 1.53.2
+      dedent: 1.7.2(babel-plugin-macros@3.1.0)
+      ts-codec: 1.3.0
+      uri-js: 4.4.1
+    transitivePeerDependencies:
+      - babel-plugin-macros
+
+  '@powersync/shared-internals@1.0.1': {}
+
+  '@powersync/sync-config-tools@0.1.3': {}
+
+  '@powersync/web@2.0.0(@journeyapps/wa-sqlite@1.7.2)(@powersync/common@2.0.0)(@powersync/shared-internals@1.0.1)':
+    dependencies:
+      '@journeyapps/wa-sqlite': 1.7.2
+      '@powersync/common': 2.0.0
+      '@powersync/shared-internals': 1.0.1
       comlink: 4.4.2
       commander: 12.1.0
 
@@ -4192,7 +4204,7 @@ snapshots:
 
   '@types/estree@1.0.9': {}
 
-  '@types/express-serve-static-core@5.1.1':
+  '@types/express-serve-static-core@5.1.2':
     dependencies:
       '@types/node': 25.7.0
       '@types/qs': 6.15.1
@@ -4202,7 +4214,7 @@ snapshots:
   '@types/express@5.0.6':
     dependencies:
       '@types/body-parser': 1.19.6
-      '@types/express-serve-static-core': 5.1.1
+      '@types/express-serve-static-core': 5.1.2
       '@types/serve-static': 2.2.0
 
   '@types/hoist-non-react-statics@3.3.7(@types/react@18.3.28)':
@@ -4216,9 +4228,9 @@ snapshots:
 
   '@types/node@15.14.9': {}
 
-  '@types/node@24.12.4':
+  '@types/node@24.13.3':
     dependencies:
-      undici-types: 7.16.0
+      undici-types: 7.18.2
 
   '@types/node@25.7.0':
     dependencies:
@@ -4345,7 +4357,7 @@ snapshots:
   ajv@8.20.0:
     dependencies:
       fast-deep-equal: 3.1.3
-      fast-uri: 3.1.2
+      fast-uri: 3.1.4
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
@@ -4385,7 +4397,7 @@ snapshots:
 
   auto-bind@5.0.1: {}
 
-  avvio@9.2.0:
+  avvio@9.3.0:
     dependencies:
       '@fastify/error': 4.2.0
       fastq: 1.20.1
@@ -4411,11 +4423,11 @@ snapshots:
 
   big-integer@1.6.52: {}
 
-  brace-expansion@2.1.1:
+  brace-expansion@2.1.2:
     dependencies:
       balanced-match: 1.0.2
 
-  brace-expansion@5.0.6:
+  brace-expansion@5.0.8:
     dependencies:
       balanced-match: 4.0.4
 
@@ -4425,7 +4437,7 @@ snapshots:
 
   bson@6.10.4: {}
 
-  bson@7.2.0: {}
+  bson@7.3.1: {}
 
   bundle-name@4.1.0:
     dependencies:
@@ -4452,7 +4464,7 @@ snapshots:
 
   change-case@5.4.4: {}
 
-  chardet@2.1.1: {}
+  chardet@2.2.0: {}
 
   check-error@2.1.3: {}
 
@@ -4679,8 +4691,6 @@ snapshots:
     dependencies:
       '@types/estree': 1.0.9
 
-  event-iterator@2.0.0: {}
-
   eventemitter3@5.0.4: {}
 
   execa@8.0.1:
@@ -4701,12 +4711,12 @@ snapshots:
 
   fast-deep-equal@3.1.3: {}
 
-  fast-json-stringify@6.4.0:
+  fast-json-stringify@7.0.1:
     dependencies:
       '@fastify/merge-json-schemas': 0.2.1
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
-      fast-uri: 3.1.2
+      fast-uri: 4.1.1
       json-schema-ref-resolver: 3.0.0
       rfdc: 1.4.1
 
@@ -4714,27 +4724,29 @@ snapshots:
     dependencies:
       fast-decode-uri-component: 1.0.1
 
-  fast-uri@3.1.2: {}
+  fast-uri@3.1.4: {}
+
+  fast-uri@4.1.1: {}
 
   fastify-plugin@5.1.0: {}
 
-  fastify@5.8.5:
+  fastify@5.10.0:
     dependencies:
       '@fastify/ajv-compiler': 4.0.5
       '@fastify/error': 4.2.0
-      '@fastify/fast-json-stringify-compiler': 5.0.3
+      '@fastify/fast-json-stringify-compiler': 5.1.0
       '@fastify/proxy-addr': 5.1.0
       abstract-logging: 2.0.1
-      avvio: 9.2.0
-      fast-json-stringify: 6.4.0
-      find-my-way: 9.6.0
+      avvio: 9.3.0
+      fast-json-stringify: 7.0.1
+      find-my-way: 9.7.0
       light-my-request: 6.6.0
       pino: 10.3.1
       process-warning: 5.0.0
       rfdc: 1.4.1
       secure-json-parse: 4.1.0
-      semver: 7.8.1
-      toad-cache: 3.7.1
+      semver: 7.8.5
+      toad-cache: 3.7.4
 
   fastq@1.20.1:
     dependencies:
@@ -4744,6 +4756,10 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.4
 
+  fdir@6.5.0(picomatch@4.0.5):
+    optionalDependencies:
+      picomatch: 4.0.5
+
   filelist@1.0.6:
     dependencies:
       minimatch: 5.1.9
@@ -4752,7 +4768,7 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  find-my-way@9.6.0:
+  find-my-way@9.7.0:
     dependencies:
       fast-deep-equal: 3.1.3
       fast-querystring: 1.1.2
@@ -4814,7 +4830,7 @@ snapshots:
 
   husky@9.1.7: {}
 
-  iconv-lite@0.7.2:
+  iconv-lite@0.7.3:
     dependencies:
       safer-buffer: 2.1.2
 
@@ -4852,7 +4868,7 @@ snapshots:
       type-fest: 4.41.0
       widest-line: 5.0.0
       wrap-ansi: 9.0.2
-      ws: 8.21.0
+      ws: 8.21.1
       yoga-wasm-web: 0.3.3
     optionalDependencies:
       '@types/react': 18.3.28
@@ -4918,7 +4934,7 @@ snapshots:
 
   jose@5.10.0: {}
 
-  jose@6.2.3: {}
+  jose@6.2.4: {}
 
   js-logger@1.6.1: {}
 
@@ -4926,7 +4942,7 @@ snapshots:
 
   js-tokens@9.0.1: {}
 
-  js-yaml@4.2.0:
+  js-yaml@4.3.0:
     dependencies:
       argparse: 2.0.1
 
@@ -5040,7 +5056,7 @@ snapshots:
   log-symbols@7.0.1:
     dependencies:
       is-unicode-supported: 2.1.0
-      yoctocolors: 2.1.2
+      yoctocolors: 2.2.0
 
   log-update@6.1.0:
     dependencies:
@@ -5088,11 +5104,11 @@ snapshots:
 
   minimatch@10.2.5:
     dependencies:
-      brace-expansion: 5.0.6
+      brace-expansion: 5.0.8
 
   minimatch@5.1.9:
     dependencies:
-      brace-expansion: 2.1.1
+      brace-expansion: 2.1.2
 
   mnemonist@0.40.0:
     dependencies:
@@ -5125,14 +5141,14 @@ snapshots:
     dependencies:
       hosted-git-info: 7.0.2
       proc-log: 4.2.0
-      semver: 7.8.1
+      semver: 7.8.5
       validate-npm-package-name: 5.0.1
 
   npm-run-path@5.3.0:
     dependencies:
       path-key: 4.0.0
 
-  npm@11.16.0: {}
+  npm@11.18.0: {}
 
   oauth4webapi@3.8.6: {}
 
@@ -5167,7 +5183,7 @@ snapshots:
       powershell-utils: 0.1.0
       wsl-utils: 0.3.1
 
-  ora@9.4.0:
+  ora@9.4.1:
     dependencies:
       chalk: 5.6.2
       cli-cursor: 5.0.0
@@ -5176,7 +5192,7 @@ snapshots:
       is-unicode-supported: 2.1.0
       log-symbols: 7.0.1
       stdin-discarder: 0.3.2
-      string-width: 8.2.1
+      string-width: 8.2.2
 
   package-up@5.0.0:
     dependencies:
@@ -5220,6 +5236,8 @@ snapshots:
 
   picomatch@4.0.4: {}
 
+  picomatch@4.0.5: {}
+
   pidtree@0.6.0: {}
 
   pino-abstract-transport@3.0.0:
@@ -5258,31 +5276,31 @@ snapshots:
 
   powershell-utils@0.1.0: {}
 
-  powersync@0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0):
+  powersync@0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0):
     dependencies:
       '@fastify/cors': 10.1.0
       '@inquirer/prompts': 7.10.1(@types/node@25.7.0)
-      '@journeyapps-labs/common-utils': 1.0.1
-      '@oclif/core': 4.11.4
-      '@oclif/plugin-autocomplete': 3.2.50
-      '@oclif/plugin-commands': 4.1.57
-      '@oclif/plugin-help': 6.2.50
-      '@oclif/plugin-plugins': 5.4.72
-      '@powersync/cli-core': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-plugin-config-edit': 0.9.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-plugin-docker': 0.9.6(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
-      '@powersync/cli-schemas': 0.9.6(babel-plugin-macros@3.1.0)
-      '@powersync/management-client': 0.1.2(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
-      '@powersync/management-types': 0.2.1(babel-plugin-macros@3.1.0)
-      '@powersync/service-sync-rules': 0.36.0
+      '@journeyapps-labs/common-utils': 1.0.2
+      '@oclif/core': 4.13.0
+      '@oclif/plugin-autocomplete': 3.2.54
+      '@oclif/plugin-commands': 4.1.61
+      '@oclif/plugin-help': 6.2.55
+      '@oclif/plugin-plugins': 5.4.86
+      '@powersync/cli-core': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-plugin-config-edit': 0.10.0(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-plugin-docker': 0.10.0(@types/json-schema@7.0.15)(@types/node@25.7.0)(babel-plugin-macros@3.1.0)
+      '@powersync/cli-schemas': 0.10.0(babel-plugin-macros@3.1.0)
+      '@powersync/management-client': 0.1.6(@types/json-schema@7.0.15)(babel-plugin-macros@3.1.0)
+      '@powersync/management-types': 0.2.5(babel-plugin-macros@3.1.0)
+      '@powersync/service-sync-rules': 0.37.0
       '@powersync/service-types': 0.15.2(babel-plugin-macros@3.1.0)
-      '@powersync/sync-config-tools': 0.1.2
-      bson: 7.2.0
-      fastify: 5.8.5
-      jose: 6.2.3
+      '@powersync/sync-config-tools': 0.1.3
+      bson: 7.3.1
+      fastify: 5.10.0
+      jose: 6.2.4
       lodash: 4.18.1
       open: 11.0.0
-      ora: 9.4.0
+      ora: 9.4.1
       ts-codec: 1.3.0
       yaml: 2.9.0
     transitivePeerDependencies:
@@ -5506,7 +5524,7 @@ snapshots:
 
   secure-json-parse@4.1.0: {}
 
-  semver@7.8.1: {}
+  semver@7.8.5: {}
 
   server-only@0.0.1: {}
 
@@ -5581,7 +5599,7 @@ snapshots:
       get-east-asian-width: 1.6.0
       strip-ansi: 7.2.0
 
-  string-width@8.2.1:
+  string-width@8.2.2:
     dependencies:
       get-east-asian-width: 1.6.0
       strip-ansi: 7.2.0
@@ -5631,8 +5649,8 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
+      fdir: 6.5.0(picomatch@4.0.5)
+      picomatch: 4.0.5
 
   tinypool@1.1.1: {}
 
@@ -5644,7 +5662,7 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  toad-cache@3.7.1: {}
+  toad-cache@3.7.4: {}
 
   totalist@3.0.1: {}
 
@@ -5660,15 +5678,13 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  undici-types@7.16.0: {}
+  undici-types@7.18.2: {}
 
   undici-types@7.21.0: {}
 
   uri-js@4.4.1:
     dependencies:
       punycode: 2.3.1
-
-  uuid@13.0.2: {}
 
   uuid@14.0.0: {}
 
@@ -5815,7 +5831,7 @@ snapshots:
 
   ws@8.20.1: {}
 
-  ws@8.21.0: {}
+  ws@8.21.1: {}
 
   wsl-utils@0.3.1:
     dependencies:
@@ -5844,7 +5860,7 @@ snapshots:
 
   yoctocolors-cjs@2.1.3: {}
 
-  yoctocolors@2.1.2: {}
+  yoctocolors@2.2.0: {}
 
   yoga-wasm-web@0.3.3: {}
 
